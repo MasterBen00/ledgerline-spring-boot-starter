@@ -1,6 +1,6 @@
 # Ledgerline for Spring Boot
 
-[![](https://jitpack.io/v/MasterBen00/ledgerline-spring-boot-starter.svg)](https://jitpack.io/#MasterBen00/ledgerline-spring-boot-starter)
+[![](https://jitpack.io/v/masterben00/ledgerline-spring-boot-starter.svg)](https://jitpack.io/#masterben00/ledgerline-spring-boot-starter)
 
 Add subscription billing to a Spring Boot app with two settings: an API client and webhooks that are checked for you. It works with [Ledgerline](https://billing.baniamin.com), a billing service that is always in test mode, so no real money moves.
 
@@ -25,7 +25,7 @@ With Maven, add the JitPack repository and the library to `pom.xml`:
 
 ```xml
 <dependency>
-  <groupId>com.github.MasterBen00</groupId>
+  <groupId>com.github.masterben00</groupId>
   <artifactId>ledgerline-spring-boot-starter</artifactId>
   <version>v0.1.0</version>
 </dependency>
@@ -39,7 +39,7 @@ repositories {
     maven { url 'https://jitpack.io' }
 }
 dependencies {
-    implementation 'com.github.MasterBen00:ledgerline-spring-boot-starter:v0.1.0'
+    implementation 'com.github.masterben00:ledgerline-spring-boot-starter:v0.1.0'
 }
 ```
 
