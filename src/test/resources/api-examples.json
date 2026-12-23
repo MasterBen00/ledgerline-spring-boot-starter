@@ -1,0 +1,905 @@
+{
+  "POST /customers": {
+    "id": "cus_6",
+    "name": "Blue Kite",
+    "email": "pay@bluekite.example",
+    "currency": "USD",
+    "card": "ok",
+    "credit": 0,
+    "createdAt": 1801558800000
+  },
+  "GET /customers": {
+    "data": [
+      {
+        "id": "cus_1",
+        "name": "Harbor Books",
+        "email": "accounts@harborbooks.example",
+        "currency": "USD",
+        "card": "declined",
+        "credit": 0,
+        "createdAt": 1796115600000
+      }
+    ]
+  },
+  "GET /customers/:id": {
+    "id": "cus_6",
+    "name": "Blue Kite",
+    "email": "pay@bluekite.example",
+    "currency": "USD",
+    "card": "ok",
+    "credit": 0,
+    "createdAt": 1801558800000
+  },
+  "POST /customers/:id/card": {
+    "id": "cus_6",
+    "name": "Blue Kite",
+    "email": "pay@bluekite.example",
+    "currency": "USD",
+    "card": "ok",
+    "credit": 0,
+    "createdAt": 1801558800000
+  },
+  "POST /products": {
+    "id": "prod_5",
+    "name": "Studio",
+    "description": "For small design teams.",
+    "createdAt": 1801558800000
+  },
+  "GET /products": {
+    "data": [
+      {
+        "id": "prod_1",
+        "name": "Starter",
+        "description": "For one person getting going.",
+        "createdAt": 1796115600000
+      }
+    ]
+  },
+  "POST /prices": {
+    "id": "price_7",
+    "productId": "prod_5",
+    "productName": "Studio",
+    "currency": "USD",
+    "amount": 2900,
+    "interval": "month",
+    "kind": "seat",
+    "perUnits": 1,
+    "includedUnits": 0,
+    "trialDays": 7,
+    "active": true,
+    "createdAt": 1801558800000
+  },
+  "GET /prices": {
+    "data": [
+      {
+        "id": "price_1",
+        "productId": "prod_1",
+        "productName": "Starter",
+        "currency": "USD",
+        "amount": 1900,
+        "interval": "month",
+        "kind": "flat",
+        "perUnits": 1,
+        "includedUnits": 0,
+        "trialDays": 0,
+        "active": true,
+        "createdAt": 1796115600000
+      }
+    ]
+  },
+  "POST /prices/:id/archive": {
+    "id": "price_5",
+    "productId": "prod_3",
+    "productName": "Scale",
+    "currency": "USD",
+    "amount": 99000,
+    "interval": "year",
+    "kind": "flat",
+    "perUnits": 1,
+    "includedUnits": 0,
+    "trialDays": 0,
+    "active": false,
+    "createdAt": 1796115600000
+  },
+  "POST /coupons": {
+    "id": "cpn_2",
+    "code": "SPRING25",
+    "percentOff": 25,
+    "amountOff": null,
+    "currency": null,
+    "invoices": 3,
+    "active": true,
+    "createdAt": 1801558800000
+  },
+  "GET /coupons": {
+    "data": [
+      {
+        "id": "cpn_1",
+        "code": "WELCOME20",
+        "percentOff": 20,
+        "amountOff": null,
+        "currency": null,
+        "invoices": 3,
+        "active": true,
+        "createdAt": 1796115600000
+      }
+    ]
+  },
+  "POST /coupons/:id/archive": {
+    "id": "cpn_1",
+    "code": "WELCOME20",
+    "percentOff": 20,
+    "amountOff": null,
+    "currency": null,
+    "invoices": 3,
+    "active": false,
+    "createdAt": 1796115600000
+  },
+  "POST /subscriptions": {
+    "id": "sub_7",
+    "customerId": "cus_6",
+    "customerName": "Blue Kite",
+    "price": {
+      "id": "price_7",
+      "productId": "prod_5",
+      "productName": "Studio",
+      "currency": "USD",
+      "amount": 2900,
+      "interval": "month",
+      "kind": "seat",
+      "perUnits": 1,
+      "includedUnits": 0,
+      "trialDays": 7,
+      "active": true,
+      "createdAt": 1801558800000
+    },
+    "quantity": 3,
+    "status": "active",
+    "usage": 0,
+    "nextAmount": 6525,
+    "coupon": {
+      "code": "SPRING25",
+      "percentOff": 25,
+      "amountOff": null,
+      "invoicesLeft": 2
+    },
+    "periodStart": 1801558800000,
+    "periodEnd": 1803978000000,
+    "cancelAtPeriodEnd": false,
+    "canceledAt": null,
+    "createdAt": 1801558800000
+  },
+  "GET /subscriptions": {
+    "data": [
+      {
+        "id": "sub_7",
+        "customerId": "cus_6",
+        "customerName": "Blue Kite",
+        "price": {
+          "id": "price_7",
+          "productId": "prod_5",
+          "productName": "Studio",
+          "currency": "USD",
+          "amount": 2900,
+          "interval": "month",
+          "kind": "seat",
+          "perUnits": 1,
+          "includedUnits": 0,
+          "trialDays": 7,
+          "active": true,
+          "createdAt": 1801558800000
+        },
+        "quantity": 3,
+        "status": "active",
+        "usage": 0,
+        "nextAmount": 6525,
+        "coupon": {
+          "code": "SPRING25",
+          "percentOff": 25,
+          "amountOff": null,
+          "invoicesLeft": 2
+        },
+        "periodStart": 1801558800000,
+        "periodEnd": 1803978000000,
+        "cancelAtPeriodEnd": false,
+        "canceledAt": null,
+        "createdAt": 1801558800000
+      }
+    ]
+  },
+  "GET /subscriptions/:id": {
+    "id": "sub_7",
+    "customerId": "cus_6",
+    "customerName": "Blue Kite",
+    "price": {
+      "id": "price_7",
+      "productId": "prod_5",
+      "productName": "Studio",
+      "currency": "USD",
+      "amount": 2900,
+      "interval": "month",
+      "kind": "seat",
+      "perUnits": 1,
+      "includedUnits": 0,
+      "trialDays": 7,
+      "active": true,
+      "createdAt": 1801558800000
+    },
+    "quantity": 3,
+    "status": "active",
+    "usage": 0,
+    "nextAmount": 6525,
+    "coupon": {
+      "code": "SPRING25",
+      "percentOff": 25,
+      "amountOff": null,
+      "invoicesLeft": 2
+    },
+    "periodStart": 1801558800000,
+    "periodEnd": 1803978000000,
+    "cancelAtPeriodEnd": false,
+    "canceledAt": null,
+    "createdAt": 1801558800000
+  },
+  "POST /subscriptions/:id/preview": {
+    "lines": [
+      {
+        "description": "Unused time on Studio monthly, 3 seats",
+        "amount": -6525,
+        "periodStart": 1801558800000,
+        "periodEnd": 1803978000000,
+        "calculation": {
+          "kind": "prorated",
+          "unitAmount": 2900,
+          "quantity": 3,
+          "discount": 2175,
+          "part": 2419200000,
+          "whole": 2419200000
+        }
+      },
+      {
+        "description": "Remaining time on Studio monthly, 5 seats",
+        "amount": 10875,
+        "periodStart": 1801558800000,
+        "periodEnd": 1803978000000,
+        "calculation": {
+          "kind": "prorated",
+          "unitAmount": 2900,
+          "quantity": 5,
+          "discount": 3625,
+          "part": 2419200000,
+          "whole": 2419200000
+        }
+      }
+    ],
+    "total": 4350,
+    "creditApplied": 0,
+    "amountDue": 4350,
+    "creditAdded": 0,
+    "periodStart": 1801558800000,
+    "periodEnd": 1803978000000,
+    "currency": "USD"
+  },
+  "POST /subscriptions/:id/change": {
+    "id": "sub_7",
+    "customerId": "cus_6",
+    "customerName": "Blue Kite",
+    "price": {
+      "id": "price_7",
+      "productId": "prod_5",
+      "productName": "Studio",
+      "currency": "USD",
+      "amount": 2900,
+      "interval": "month",
+      "kind": "seat",
+      "perUnits": 1,
+      "includedUnits": 0,
+      "trialDays": 7,
+      "active": true,
+      "createdAt": 1801558800000
+    },
+    "quantity": 5,
+    "status": "active",
+    "usage": 0,
+    "nextAmount": 10875,
+    "coupon": {
+      "code": "SPRING25",
+      "percentOff": 25,
+      "amountOff": null,
+      "invoicesLeft": 2
+    },
+    "periodStart": 1801558800000,
+    "periodEnd": 1803978000000,
+    "cancelAtPeriodEnd": false,
+    "canceledAt": null,
+    "createdAt": 1801558800000
+  },
+  "POST /subscriptions/:id/coupon": {
+    "id": "sub_7",
+    "customerId": "cus_6",
+    "customerName": "Blue Kite",
+    "price": {
+      "id": "price_7",
+      "productId": "prod_5",
+      "productName": "Studio",
+      "currency": "USD",
+      "amount": 2900,
+      "interval": "month",
+      "kind": "seat",
+      "perUnits": 1,
+      "includedUnits": 0,
+      "trialDays": 7,
+      "active": true,
+      "createdAt": 1801558800000
+    },
+    "quantity": 5,
+    "status": "active",
+    "usage": 0,
+    "nextAmount": 14500,
+    "coupon": null,
+    "periodStart": 1801558800000,
+    "periodEnd": 1803978000000,
+    "cancelAtPeriodEnd": false,
+    "canceledAt": null,
+    "createdAt": 1801558800000
+  },
+  "POST /subscriptions/:id/cancel": {
+    "id": "sub_7",
+    "customerId": "cus_6",
+    "customerName": "Blue Kite",
+    "price": {
+      "id": "price_7",
+      "productId": "prod_5",
+      "productName": "Studio",
+      "currency": "USD",
+      "amount": 2900,
+      "interval": "month",
+      "kind": "seat",
+      "perUnits": 1,
+      "includedUnits": 0,
+      "trialDays": 7,
+      "active": true,
+      "createdAt": 1801558800000
+    },
+    "quantity": 5,
+    "status": "active",
+    "usage": 0,
+    "nextAmount": 14500,
+    "coupon": null,
+    "periodStart": 1801558800000,
+    "periodEnd": 1803978000000,
+    "cancelAtPeriodEnd": true,
+    "canceledAt": null,
+    "createdAt": 1801558800000
+  },
+  "POST /subscriptions/:id/resume": {
+    "id": "sub_7",
+    "customerId": "cus_6",
+    "customerName": "Blue Kite",
+    "price": {
+      "id": "price_7",
+      "productId": "prod_5",
+      "productName": "Studio",
+      "currency": "USD",
+      "amount": 2900,
+      "interval": "month",
+      "kind": "seat",
+      "perUnits": 1,
+      "includedUnits": 0,
+      "trialDays": 7,
+      "active": true,
+      "createdAt": 1801558800000
+    },
+    "quantity": 5,
+    "status": "active",
+    "usage": 0,
+    "nextAmount": 14500,
+    "coupon": null,
+    "periodStart": 1801558800000,
+    "periodEnd": 1803978000000,
+    "cancelAtPeriodEnd": false,
+    "canceledAt": null,
+    "createdAt": 1801558800000
+  },
+  "POST /usage": {
+    "accepted": 1,
+    "duplicates": 0
+  },
+  "GET /invoices": {
+    "data": [
+      {
+        "id": "inv_13",
+        "number": "INV-0013",
+        "customerId": "cus_6",
+        "customerName": "Blue Kite",
+        "subscriptionId": "sub_7",
+        "currency": "USD",
+        "reason": "change",
+        "status": "paid",
+        "lines": [
+          {
+            "description": "Unused time on Studio monthly, 3 seats",
+            "amount": -6525,
+            "periodStart": 1801558800000,
+            "periodEnd": 1803978000000,
+            "calculation": {
+              "kind": "prorated",
+              "unitAmount": 2900,
+              "quantity": 3,
+              "discount": 2175,
+              "part": 2419200000,
+              "whole": 2419200000
+            }
+          },
+          {
+            "description": "Remaining time on Studio monthly, 5 seats",
+            "amount": 10875,
+            "periodStart": 1801558800000,
+            "periodEnd": 1803978000000,
+            "calculation": {
+              "kind": "prorated",
+              "unitAmount": 2900,
+              "quantity": 5,
+              "discount": 3625,
+              "part": 2419200000,
+              "whole": 2419200000
+            }
+          }
+        ],
+        "total": 4350,
+        "creditApplied": 0,
+        "amountDue": 4350,
+        "amountOpen": 0,
+        "credited": 0,
+        "nextRetryAt": null,
+        "periodStart": 1801558800000,
+        "createdAt": 1801558800000,
+        "paidAt": 1801558800000
+      }
+    ],
+    "hasMore": false
+  },
+  "GET /invoices/:id": {
+    "id": "inv_11",
+    "number": "INV-0011",
+    "customerId": "cus_1",
+    "customerName": "Harbor Books",
+    "subscriptionId": "sub_1",
+    "currency": "USD",
+    "reason": "renewal",
+    "status": "open",
+    "lines": [
+      {
+        "description": "Scale monthly",
+        "amount": 9900,
+        "periodStart": 1801472400000,
+        "periodEnd": 1803891600000,
+        "calculation": {
+          "kind": "full",
+          "unitAmount": 9900,
+          "quantity": 1
+        }
+      }
+    ],
+    "total": 9900,
+    "creditApplied": 0,
+    "amountDue": 9900,
+    "amountOpen": 9900,
+    "credited": 0,
+    "nextRetryAt": 1801731600000,
+    "periodStart": 1801472400000,
+    "createdAt": 1801472400000,
+    "paidAt": null,
+    "creditable": {
+      "reduce": 9900,
+      "refund": 0,
+      "credit": 0
+    },
+    "creditNotes": [],
+    "payments": [
+      {
+        "id": "pay_11",
+        "amount": 9900,
+        "status": "failed",
+        "card": "declined",
+        "failure": "The card was declined.",
+        "createdAt": 1801472400000
+      }
+    ],
+    "ledger": [
+      {
+        "id": "le_43",
+        "transaction": "txn_22",
+        "account": "receivable",
+        "amount": 9900,
+        "currency": "USD",
+        "customerId": "cus_1",
+        "invoiceId": "inv_11",
+        "memo": "Invoice issued",
+        "createdAt": 1801472400000
+      },
+      {
+        "id": "le_44",
+        "transaction": "txn_22",
+        "account": "revenue",
+        "amount": -9900,
+        "currency": "USD",
+        "customerId": "cus_1",
+        "invoiceId": "inv_11",
+        "memo": "Invoice issued",
+        "createdAt": 1801472400000
+      }
+    ]
+  },
+  "POST /invoices/:id/pay": {
+    "id": "inv_11",
+    "number": "INV-0011",
+    "customerId": "cus_1",
+    "customerName": "Harbor Books",
+    "subscriptionId": "sub_1",
+    "currency": "USD",
+    "reason": "renewal",
+    "status": "open",
+    "lines": [
+      {
+        "description": "Scale monthly",
+        "amount": 9900,
+        "periodStart": 1801472400000,
+        "periodEnd": 1803891600000,
+        "calculation": {
+          "kind": "full",
+          "unitAmount": 9900,
+          "quantity": 1
+        }
+      }
+    ],
+    "total": 9900,
+    "creditApplied": 0,
+    "amountDue": 9900,
+    "amountOpen": 9900,
+    "credited": 0,
+    "nextRetryAt": 1801731600000,
+    "periodStart": 1801472400000,
+    "createdAt": 1801472400000,
+    "paidAt": null,
+    "creditable": {
+      "reduce": 9900,
+      "refund": 0,
+      "credit": 0
+    },
+    "creditNotes": [],
+    "payments": [
+      {
+        "id": "pay_11",
+        "amount": 9900,
+        "status": "failed",
+        "card": "declined",
+        "failure": "The card was declined.",
+        "createdAt": 1801472400000
+      }
+    ],
+    "ledger": [
+      {
+        "id": "le_43",
+        "transaction": "txn_22",
+        "account": "receivable",
+        "amount": 9900,
+        "currency": "USD",
+        "customerId": "cus_1",
+        "invoiceId": "inv_11",
+        "memo": "Invoice issued",
+        "createdAt": 1801472400000
+      },
+      {
+        "id": "le_44",
+        "transaction": "txn_22",
+        "account": "revenue",
+        "amount": -9900,
+        "currency": "USD",
+        "customerId": "cus_1",
+        "invoiceId": "inv_11",
+        "memo": "Invoice issued",
+        "createdAt": 1801472400000
+      }
+    ]
+  },
+  "POST /credit-notes": {
+    "id": "inv_11",
+    "number": "INV-0011",
+    "customerId": "cus_1",
+    "customerName": "Harbor Books",
+    "subscriptionId": "sub_1",
+    "currency": "USD",
+    "reason": "renewal",
+    "status": "open",
+    "lines": [
+      {
+        "description": "Scale monthly",
+        "amount": 9900,
+        "periodStart": 1801472400000,
+        "periodEnd": 1803891600000,
+        "calculation": {
+          "kind": "full",
+          "unitAmount": 9900,
+          "quantity": 1
+        }
+      }
+    ],
+    "total": 9900,
+    "creditApplied": 0,
+    "amountDue": 9900,
+    "amountOpen": 7900,
+    "credited": 2000,
+    "nextRetryAt": 1801731600000,
+    "periodStart": 1801472400000,
+    "createdAt": 1801472400000,
+    "paidAt": null,
+    "creditable": {
+      "reduce": 7900,
+      "refund": 0,
+      "credit": 0
+    },
+    "creditNotes": [
+      {
+        "id": "cn_2",
+        "number": "CN-0002",
+        "invoiceId": "inv_11",
+        "amount": 2000,
+        "method": "reduce",
+        "reason": "Agreed discount",
+        "createdAt": 1801558800000
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_11",
+        "amount": 9900,
+        "status": "failed",
+        "card": "declined",
+        "failure": "The card was declined.",
+        "createdAt": 1801472400000
+      }
+    ],
+    "ledger": [
+      {
+        "id": "le_43",
+        "transaction": "txn_22",
+        "account": "receivable",
+        "amount": 9900,
+        "currency": "USD",
+        "customerId": "cus_1",
+        "invoiceId": "inv_11",
+        "memo": "Invoice issued",
+        "createdAt": 1801472400000
+      },
+      {
+        "id": "le_44",
+        "transaction": "txn_22",
+        "account": "revenue",
+        "amount": -9900,
+        "currency": "USD",
+        "customerId": "cus_1",
+        "invoiceId": "inv_11",
+        "memo": "Invoice issued",
+        "createdAt": 1801472400000
+      },
+      {
+        "id": "le_53",
+        "transaction": "txn_27",
+        "account": "revenue",
+        "amount": 2000,
+        "currency": "USD",
+        "customerId": "cus_1",
+        "invoiceId": "inv_11",
+        "memo": "Credit note: Agreed discount",
+        "createdAt": 1801558800000
+      },
+      {
+        "id": "le_54",
+        "transaction": "txn_27",
+        "account": "receivable",
+        "amount": -2000,
+        "currency": "USD",
+        "customerId": "cus_1",
+        "invoiceId": "inv_11",
+        "memo": "Credit note: Agreed discount",
+        "createdAt": 1801558800000
+      }
+    ]
+  },
+  "GET /credit-notes": {
+    "data": [
+      {
+        "id": "cn_2",
+        "number": "CN-0002",
+        "invoiceId": "inv_11",
+        "amount": 2000,
+        "method": "reduce",
+        "reason": "Agreed discount",
+        "createdAt": 1801558800000
+      }
+    ]
+  },
+  "POST /portal-sessions": {
+    "url": "https://ledgerline.itsbaniamin.workers.dev/portal#a1b2c3d4e5f6a7b8c9d0_000000000000000000000000000000000000000000000000",
+    "customerId": "cus_6",
+    "expiresAt": 1796119200000
+  },
+  "POST /webhook-endpoints": {
+    "id": "we_1",
+    "url": "https://bluekite.example/webhooks/ledgerline",
+    "types": [
+      "payment.failed",
+      "subscription.canceled"
+    ],
+    "enabled": true,
+    "createdAt": 1796115600000,
+    "secret": "whsec_000000000000000000000000000000000000000000000000"
+  },
+  "GET /webhook-endpoints": {
+    "data": [
+      {
+        "id": "we_1",
+        "url": "https://bluekite.example/webhooks/ledgerline",
+        "types": [
+          "payment.failed",
+          "subscription.canceled"
+        ],
+        "enabled": true,
+        "createdAt": 1796115600000
+      }
+    ]
+  },
+  "POST /webhook-endpoints/:id/disable": {
+    "id": "we_1",
+    "url": "https://bluekite.example/webhooks/ledgerline",
+    "types": [
+      "payment.failed",
+      "subscription.canceled"
+    ],
+    "enabled": false,
+    "createdAt": 1796115600000
+  },
+  "POST /webhook-endpoints/:id/enable": {
+    "id": "we_1",
+    "url": "https://bluekite.example/webhooks/ledgerline",
+    "types": [
+      "payment.failed",
+      "subscription.canceled"
+    ],
+    "enabled": true,
+    "createdAt": 1796115600000
+  },
+  "GET /deliveries": {
+    "data": [
+      {
+        "id": "dlv_1",
+        "endpointId": "we_1",
+        "url": "https://bluekite.example/webhooks/ledgerline",
+        "event": {
+          "id": "evt_52",
+          "type": "payment.failed",
+          "objectId": "inv_11",
+          "customerId": "cus_1",
+          "summary": "$79.00 failed: The card was declined. Trying again in 2 days.",
+          "createdAt": 1801558800000
+        },
+        "status": "pending",
+        "attempts": [],
+        "nextAt": 1796115600000,
+        "createdAt": 1796115600000
+      }
+    ],
+    "hasMore": false
+  },
+  "POST /deliveries/:id/resend": {
+    "id": "dlv_1",
+    "endpointId": "we_1",
+    "url": "https://bluekite.example/webhooks/ledgerline",
+    "event": {
+      "id": "evt_52",
+      "type": "payment.failed",
+      "objectId": "inv_11",
+      "customerId": "cus_1",
+      "summary": "$79.00 failed: The card was declined. Trying again in 2 days.",
+      "createdAt": 1801558800000
+    },
+    "status": "pending",
+    "attempts": [],
+    "nextAt": 1796115600000,
+    "createdAt": 1796115600000
+  },
+  "DELETE /webhook-endpoints/:id": {
+    "ok": true
+  },
+  "GET /events": {
+    "data": [
+      {
+        "id": "evt_52",
+        "type": "payment.failed",
+        "objectId": "inv_11",
+        "customerId": "cus_1",
+        "summary": "$79.00 failed: The card was declined. Trying again in 2 days.",
+        "createdAt": 1801558800000
+      }
+    ],
+    "hasMore": false
+  },
+  "GET /ledger": {
+    "data": [
+      {
+        "id": "le_54",
+        "transaction": "txn_27",
+        "account": "receivable",
+        "amount": -2000,
+        "currency": "USD",
+        "customerId": "cus_1",
+        "invoiceId": "inv_11",
+        "memo": "Credit note: Agreed discount",
+        "createdAt": 1801558800000
+      }
+    ],
+    "hasMore": false
+  },
+  "GET /overview": {
+    "mrr": [
+      {
+        "currency": "USD",
+        "amount": 40940
+      }
+    ],
+    "statuses": {
+      "trialing": 0,
+      "active": 6,
+      "past_due": 1,
+      "unpaid": 0,
+      "canceled": 0
+    },
+    "openInvoices": [
+      {
+        "currency": "USD",
+        "amount": 7900,
+        "count": 1
+      }
+    ],
+    "upcoming": [
+      {
+        "subscriptionId": "sub_2",
+        "customerId": "cus_2",
+        "customerName": "Padma Courier",
+        "at": 1801818000000,
+        "amount": 150000,
+        "currency": "BDT",
+        "trialEnds": false,
+        "cancels": false
+      }
+    ],
+    "balances": [
+      {
+        "currency": "BDT",
+        "account": "cash",
+        "amount": 300000
+      }
+    ]
+  },
+  "GET /clock": {
+    "now": 1801558800000,
+    "target": null,
+    "nextDue": 1801731600000,
+    "expiresAt": 1796115600000,
+    "saved": false,
+    "name": "Demo",
+    "rowsUsed": 0,
+    "rowsLimit": 6000
+  },
+  "POST /clock/advance": {
+    "now": 1801558800000,
+    "target": 1801645200000,
+    "nextDue": 1801731600000,
+    "expiresAt": 1796115600000,
+    "saved": false,
+    "name": "Demo",
+    "rowsUsed": 0,
+    "rowsLimit": 6000
+  }
+}
